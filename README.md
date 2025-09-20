@@ -1,42 +1,63 @@
 # Ginger Science BioAgent
-### Created in BioAgent x AI hackathon
 
-We will extend the BioAgent functionality to marketplace delivery of data in Chronium/Chainlink hackathon June 2025
+### 🧬 Created in BioAgent x AI Hackathon
 
-### 1. This agent monitors a Google Drive folder for research papers. When it gets a new paper, it analyzes it and adds it to a knowledge graph. 
+We are extending **BioAgent** functionality to support marketplace data delivery for the **Chronium/Chainlink Hackathon – June 2025**.
 
-### 2. The front end agent, "Vivian Flame" is able to generate novel hypotheses from this data. 
+---
 
-### 3. Vivian calls plugin-nft-generation on /GENERATE_COLLECTION
+## 🧠 Core Features
 
-### 4. Vivian posts to Ginger Science Discord and X. 
+1. **Research Paper Monitoring**  
+   Watches a Google Drive folder for research papers. When a paper is uploaded, it automatically analyzes it and adds it to the knowledge graph.
 
-## TODO: 
-- refine social posting instructions for production
-- Refine metadata on plugin so mint functions triggers smoothly
+2. **Vivian Flame – Hypothesis Generation**  
+   The frontend agent *Vivian Flame* generates novel hypotheses from the processed data.
 
-# Instructions
+3. **NFT Collection Trigger**  
+   Vivian calls `plugin-nft-generation` on `/GENERATE_COLLECTION`.
 
-I was able to get the BioAgent running by taking these steps, in this order:
+4. **Social Posting**  
+   Automatically posts results to **Ginger Science Discord** and **X (Twitter)**.
 
-- Clone this repo https://github.com/bio-xyz/BioAgents 
-- Setup dependencies https://github.com/bio-xyz/BioAgents/blob/main/SETUP.md 
-- Plugin setup https://github.com/bio-xyz/plugin-bioagent 
-- Database & Quickstart https://github.com/bio-xyz/BioAgents/blob/main/QUICKSTART.md 
+---
 
-run `nvm use 20` if you get an error, then try again.
+## ✅ TODO
 
+- Refine social posting instructions for production  
+- Improve metadata on plugin to ensure mint functions trigger smoothly  
 
+---
 
+## 🛠️ Setup Instructions
 
-# BioAgent 🤖🧬
+Follow these steps to run **BioAgent** locally:
 
-An agentic framework for biological research and analysis.
+- **Clone this repo**  
+  ```bash
+  git clone https://github.com/bio-xyz/BioAgents-v1.git
+  cd BioAgents-v1
+  ```
 
-## Getting Started
+- **Setup dependencies**  
+  [SETUP.md](https://github.com/bio-xyz/BioAgents-v1/blob/main/SETUP.md)
 
-See [SETUP.md](SETUP.md) for detailed local development setup instructions.
+- **Database & Quickstart**  
+  [QUICKSTART.md](https://github.com/bio-xyz/BioAgents-v1/blob/main/QUICKSTART.md)
 
-See [QUICKSTART.md](QUICKSTART.md) for the quickstart guide.
+> 💡 **Tip:** If you get an error, run `nvm use 20` and try again.
 
-Proudly powered by [Eliza v2 🤖](https://github.com/elizaOS/eliza)
+---
+
+## 🤖 BioAgent Framework
+
+An agentic framework for **biological research and analysis**.
+
+### Getting Started
+
+- Detailed local setup guide: [SETUP.md](https://github.com/bio-xyz/BioAgents-v1/blob/main/SETUP.md)  
+- Quickstart guide: [QUICKSTART.md](https://github.com/bio-xyz/BioAgents-v1/blob/main/QUICKSTART.md)
+
+---
+
+**Proudly powered by [Eliza v2 🤖](https://github.com/elizaOS/eliza)**
